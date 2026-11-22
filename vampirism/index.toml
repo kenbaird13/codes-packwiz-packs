@@ -275,6 +275,11 @@ hash = "42fd36ad92e8ad69042a62059b7fe5e27bc0c8cd944e470fb2ff9ff37522883e"
 metafile = true
 
 [[files]]
+file = "mods/guide-api.pw.toml"
+hash = "d973a76275a2ed58cda27e322b6bebe217144f1083f5a3eb41074dd2785a4fd5"
+metafile = true
+
+[[files]]
 file = "mods/idas.pw.toml"
 hash = "36fdcf1f75f1fdf0ef2f1744b0b5538b7f5c7e758583c3c2b805c9f7789da806"
 metafile = true
