@@ -110,6 +110,11 @@ hash = "9ffb89daff898bb5b4068e5a84d41cfe277f94b561f6d3074e3ca4c7dfe0e623"
 metafile = true
 
 [[files]]
+file = "mods/create-connected.pw.toml"
+hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
+metafile = true
+
+[[files]]
 file = "mods/create-dragons-plus.pw.toml"
 hash = "99b23d072e29c45e9235d721156caf07fd22b18f91019b058aaad253db41ce49"
 metafile = true
@@ -122,11 +127,6 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "067a87c37ba756516d5461b9c356130bbfa91a69b835f8e3738e218f9a5ed707"
-metafile = true
-
-[[files]]
-file = "mods/createaddition.pw.toml"
-hash = "01743a8ffce604348433702b80d2f6ce9f9967fbc5e275fa64f980e1d6c59f5f"
 metafile = true
 
 [[files]]
