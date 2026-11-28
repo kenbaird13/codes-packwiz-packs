@@ -85,6 +85,11 @@ hash = "89199c111f8c500fd0aa215ee13582420befe1979b3330df60513b54064e0f92"
 metafile = true
 
 [[files]]
+file = "mods/configurable.pw.toml"
+hash = "dcd40eb17aefa2335e200f44114967260f5b5bc3dbae4e426c19dabcc89a6019"
+metafile = true
+
+[[files]]
 file = "mods/connector.pw.toml"
 hash = "a38d72ca403e9064338be6e0cf69532768b0c1aba8f88703a8ce74c2734da522"
 metafile = true
@@ -162,6 +167,11 @@ metafile = true
 [[files]]
 file = "mods/emi-professions-emip.pw.toml"
 hash = "cf6f3e2479dc0d103e3c76b4adcb4f77a9186ecdffad3d444634a1a0c4ec0d1b"
+metafile = true
+
+[[files]]
+file = "mods/emi-trades-reborn.pw.toml"
+hash = "8fb8f71bf1d75a789d806632bfc502a96bbd155cf927bab4908591f5e8be12bd"
 metafile = true
 
 [[files]]
@@ -261,7 +271,7 @@ metafile = true
 
 [[files]]
 file = "mods/geckolib.pw.toml"
-hash = "0a933e834f0f816c326d0abeafaf1aa60310e2a5bc89bc67826cd1ffffce19c9"
+hash = "90c779c96cbee752edc819258caaa6912d8decaff4befc66a0ec170b24a3fdd1"
 metafile = true
 
 [[files]]
@@ -291,7 +301,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-armors.pw.toml"
-hash = "084c5376b3c2d86ed748a0ecdf2d3e74442021230290b68b2b94b18fe09a5314"
+hash = "860ffc3e1d43cfbba518fc1db00c99da187ce353301da4ad5f381181fbaef932"
 metafile = true
 
 [[files]]
@@ -436,7 +446,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "3685f381d87a90af1b482492a3222af051b3b43c40bab29887165188e342fb0b"
+hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
@@ -457,6 +467,11 @@ metafile = true
 [[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "6f317710a24d3d0908c22b70970b222b95a079005257f40f0ba773ae9b48498d"
+metafile = true
+
+[[files]]
+file = "mods/neruina.pw.toml"
+hash = "2dec6835297e950b5df86d8a879e97e279b5698d14c599c5a2a192918312c5c8"
 metafile = true
 
 [[files]]
