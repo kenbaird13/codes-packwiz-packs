@@ -640,6 +640,11 @@ hash = "da7ee99189ad35aac094919fe33cac647d98533b23c228f10d4811f08989e2b8"
 metafile = true
 
 [[files]]
+file = "mods/vampirism-covered-armor-v1-21-1-neoforge-port.pw.toml"
+hash = "e4825ad8e32ea10fa24f7e7b60ff0dedcef97f15355840739e1956a5dc28c897"
+metafile = true
+
+[[files]]
 file = "mods/vampirism-integrations.pw.toml"
 hash = "0849ecebe56019ae6d6c613e52233512b1dae6893ffd971b83d019054137a168"
 metafile = true

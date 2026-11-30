@@ -1,0 +1,13 @@
+name = "Vampirism - Covered Armor v1.21.1 NEOFORGE PORT"
+filename = "vampirismcoveredarmor-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "385707bde4cd12b8f43d3b6821bfdce009ca7b12"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7375825
+project-id = 1412997
