@@ -1,0 +1,13 @@
+name = "Cobbleverse x Create Reforged (FABRIC)"
+filename = "Cobbleverse-x-Create-Reforged-FABRIC-1.1.3-beta-public.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2485022c0c2092dc4a329f620c21401e46488936"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9857346
+project-id = 1810409
