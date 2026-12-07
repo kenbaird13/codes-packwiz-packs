@@ -1,0 +1,13 @@
+name = "Create Reforged [Unofficial]"
+filename = "create-fabric-6.0.10.3-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "13054a563543f1739520e07f4b456bef10c365f6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9845682
+project-id = 1750664

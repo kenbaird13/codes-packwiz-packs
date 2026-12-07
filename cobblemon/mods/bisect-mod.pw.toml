@@ -1,0 +1,13 @@
+name = "BisectHosting Server Integration Menu"
+filename = "BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yWSAtnfH/versions/iLFmg6WM/BHMenu-Fabric-1.21.1-1.21.1-2.5.4.jar"
+hash-format = "sha512"
+hash = "215601b15ba6e0b3c079297f31c71150c307f9a6311611936c73aa7f03168eaddda0196cae2d4b294ebff6ae0e7d7383a069450ac9e73335962f46d68ee2cd32"
+
+[update]
+[update.modrinth]
+mod-id = "yWSAtnfH"
+version = "iLFmg6WM"
