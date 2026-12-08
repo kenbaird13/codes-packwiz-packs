@@ -461,6 +461,11 @@ hash = "bed0eb5d5cf0f8a37c7dda5850674d3a5c760f4cca0d17a83f12220366461669"
 metafile = true
 
 [[files]]
+file = "mods/tbcs.pw.toml"
+hash = "40447ed002fac021f35966dff065d45e498e004d18b7a8b67f21c3021751cdd8"
+metafile = true
+
+[[files]]
 file = "mods/tips.pw.toml"
 hash = "52a9e8934ecfcf4eb45c5faf909d6af3ef7c41b1b315229bf8261abda0431ac1"
 metafile = true
