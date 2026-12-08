@@ -1,0 +1,13 @@
+name = "WTHIT"
+filename = "wthit-1.21.1-fabric-12.11.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6AQIaxuO/versions/tXthPZH8/wthit-1.21.1-fabric-12.11.0.jar"
+hash-format = "sha512"
+hash = "82bb7cfe4839265edd3d1474f9a8f40d3d099ee7c1822e041e8acbd48f0f8c949e1db2a867b6db05db95e6b8cf9bf085dbba85f838d41d4930e1741e7de02955"
+
+[update]
+[update.modrinth]
+mod-id = "6AQIaxuO"
+version = "tXthPZH8"

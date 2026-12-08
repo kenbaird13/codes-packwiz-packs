@@ -56,6 +56,11 @@ hash = "e4deb0ea54636d4611069e7f0e6b883bfd9de198529075db6970195e767b097f"
 metafile = true
 
 [[files]]
+file = "mods/badpackets.pw.toml"
+hash = "6ff12e37227232226f2fe51c0e34386540d417d06c75cb951eac01f8947bea68"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "2bcd71d9861427a99230f55d7138cd5fc9e286b97edf57135112fc7a2e4bf402"
 metafile = true
@@ -488,6 +493,11 @@ metafile = true
 [[files]]
 file = "mods/visuality.pw.toml"
 hash = "f215ae2ec2bd24a6152e413e6447b2e00c2460c0669b23def507c2cadc997d28"
+metafile = true
+
+[[files]]
+file = "mods/wthit.pw.toml"
+hash = "3c330601459378ab1ec787756ba94ac14a7a557ff7415d3a46c3e63582f08352"
 metafile = true
 
 [[files]]
