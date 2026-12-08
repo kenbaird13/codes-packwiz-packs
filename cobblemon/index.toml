@@ -131,6 +131,11 @@ hash = "355029bc8c12179bc41b80cc58438440e484324dd8664827a42801ec463f48e3"
 metafile = true
 
 [[files]]
+file = "mods/complete-cobblemon-collection-w-legendary-spawns.pw.toml"
+hash = "6993894b157717d3e9ea68e965af6c826f80586c9b2c2e904088565ebac40360"
+metafile = true
+
+[[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "f192a77bfac46238d2dd0e487317dbb4769c867cb7f82e11cd8f28fb36c16a38"
 metafile = true
