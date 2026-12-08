@@ -6,11 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-<<<<<<< Updated upstream
-hash = "618a5aced4c5a1256a3199a679bdac67d2731e41bd56f7e96f900e4a2d4e2b06"
-=======
-hash = "459c5722f4d9f48152968c001366ad7a148dbf8cb82b79d7f41a914606511d26"
->>>>>>> Stashed changes
+hash = "9feae17df9a78993e2961b183077a4b2b6ca7a30ca4be734a0e808dd752389ad"
 
 [versions]
 fabric = "0.20.1"
