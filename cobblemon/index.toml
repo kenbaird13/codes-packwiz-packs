@@ -336,6 +336,11 @@ hash = "198aa0291797097c18461b92224405cb96be84bbfb7456f742bc9e47b04a0669"
 metafile = true
 
 [[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "22ca1b774bd7f8e29a672455d8aedc1c4929c79c365cb18116173643cf22e183"
+metafile = true
+
+[[files]]
 file = "mods/navas-zamega.pw.toml"
 hash = "ca0cd1f612835b2d74e53c45009f0382d6439bc058f558cb9bee140220e67be8"
 metafile = true
