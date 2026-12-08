@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ea3622141d2dcb4db2d1c5c32781aa920ea480ca65bed72e45d2bf4db2e4ec46"
+hash = "e0ec5ba07e1e16b9ab7bc22905cf890e41152458b221d6a0602f9604d38b42da"
 
 [versions]
 fabric = "0.20.1"
@@ -14,3 +14,4 @@ minecraft = "1.21.1"
 
 [options]
 acceptable-game-versions = []
+datapack-folder = "datapacks"
