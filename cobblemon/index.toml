@@ -126,11 +126,6 @@ hash = "77e00dece058fb931ea96f0c855eb87114bca95de6a09dc6519fcc9f6b0c733c"
 metafile = true
 
 [[files]]
-file = "mods/cobbleverse-x-create-reforged-fabric.pw.toml"
-hash = "90d60953b25fe23867604cfce0ab9a495ffcdb584868ff1abefe01c94198bd21"
-metafile = true
-
-[[files]]
 file = "mods/crafting-tweaks.pw.toml"
 hash = "9fbc006e8d4d3633c3841a6415ff0ecb1da037cd5ed68d2444f6702e8bfad582"
 metafile = true
@@ -138,16 +133,6 @@ metafile = true
 [[files]]
 file = "mods/craftpresence.pw.toml"
 hash = "d0fd3fc7e4a67154cc01657b315d735b8d2e8acbe24001662a95ab1e157cb20c"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics-unofficial.pw.toml"
-hash = "14da8a4787ef708c8b8e2d9225037925a6d2235c7ad0bcad0550b2b9d9b1b415"
-metafile = true
-
-[[files]]
-file = "mods/create-reforged-unofficial.pw.toml"
-hash = "c2a1284468a091ac01f9ae4d8b4e8d56bced7282e14084d4adf1015620d5a6d8"
 metafile = true
 
 [[files]]
@@ -408,11 +393,6 @@ metafile = true
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "f8c2abb9b0f43207b6fdfd96d9168aa35a4781034179e3a89b47f3f34c193ed9"
-metafile = true
-
-[[files]]
-file = "mods/sable.pw.toml"
-hash = "2e00183a75db26b21b303763dc936e235713ba6ad028175502940d9e07b1095d"
 metafile = true
 
 [[files]]
