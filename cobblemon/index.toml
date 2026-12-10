@@ -116,6 +116,11 @@ hash = "c1b5b27406330e5d38bae37eab3daa9420d56b941cd5cbe9e2147c0c23c44258"
 metafile = true
 
 [[files]]
+file = "mods/cobbledgacha.pw.toml"
+hash = "827068db8669c6736b4269a2b245913cf0004c4b864c3d65fe07ce408fb86627"
+metafile = true
+
+[[files]]
 file = "mods/cobblefurnies.pw.toml"
 hash = "7b681d9849bfa7654fa8418a118e48e39f369340046ceb5d49c6bf655d95fa57"
 metafile = true
