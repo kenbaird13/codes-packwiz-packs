@@ -126,8 +126,18 @@ hash = "7b681d9849bfa7654fa8418a118e48e39f369340046ceb5d49c6bf655d95fa57"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-gotta-ride-em-all.pw.toml"
+hash = "56af5d11c831261beb0303a3a5ab01fe1a3384038b858494c655064e6fe12397"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
 hash = "5b4bb4aa72ab096dbc15523dd9d26a7d3218375ca7543bacfbbc5c1d5d7508a7"
+metafile = true
+
+[[files]]
+file = "mods/cobblemon-ride-on.pw.toml"
+hash = "83b653139fd115cebf5017264a5b11b18f1f9d2d3685c08bea7aa6bbc6554f7c"
 metafile = true
 
 [[files]]
