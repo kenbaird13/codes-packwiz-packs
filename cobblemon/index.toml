@@ -126,6 +126,11 @@ hash = "7b681d9849bfa7654fa8418a118e48e39f369340046ceb5d49c6bf655d95fa57"
 metafile = true
 
 [[files]]
+file = "mods/cobblemon-journey-mounts.pw.toml"
+hash = "6f434aa75689237a62052e70721a317f2dae34bc52be92ee1e3eab84bf5cce8a"
+metafile = true
+
+[[files]]
 file = "mods/cobblemon-mega-showdown.pw.toml"
 hash = "5b4bb4aa72ab096dbc15523dd9d26a7d3218375ca7543bacfbbc5c1d5d7508a7"
 metafile = true
