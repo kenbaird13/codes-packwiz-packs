@@ -336,6 +336,11 @@ hash = "57427c1127ff3e614c51db3aeb43f826bf51d2d3f71ee9248670f7df060168cb"
 metafile = true
 
 [[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "1d050a30412c6c7cb26b622b598b4211454116fb200a99425ba9440a167e9ec9"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "9bd424f1746b462d1b74c1d5a7f9fab85e2865fe882767e1e836e2f8b2a47ff5"
 metafile = true
@@ -378,11 +383,6 @@ metafile = true
 [[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "51c12d3e295dd341d494e3fadc26d488f0c6049d7bbba4d19f0cc7dcdf47178d"
-metafile = true
-
-[[files]]
-file = "mods/particular.pw.toml"
-hash = "9dd5562e1e403f302c157984c0e8d20dbed759fd7e3a212c44e8b004e0c05fe3"
 metafile = true
 
 [[files]]
@@ -527,7 +527,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "a560c3f3e91d236b3d5db6921b931e44f8dbb3d6bd887d136146691a78b903ac"
+hash = "af20070dd9497817a83162c17b181a0a44f7213ea302d059a81c5aed02d0c877"
 metafile = true
 
 [[files]]
