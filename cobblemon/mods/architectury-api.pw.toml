@@ -3,11 +3,11 @@ filename = "architectury-13.0.12-fabric.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "40207f77dcce4b19e64d2ad8ec53ecdf53147278"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar"
+hash-format = "sha512"
+hash = "e436b24aa54f9401bd0c3bfff95fd8df1fe44ebb7ea6e41aca0b337e09413265fbf96761065b8d7ebf3fabe45bd0fad0dee43d302efbf43e7bb8853dc9c821af"
 
 [update]
-[update.curseforge]
-file-id = 9608862
-project-id = 419699
+[update.modrinth]
+mod-id = "lhGA9TYQ"
+version = "WklfM1A0"
