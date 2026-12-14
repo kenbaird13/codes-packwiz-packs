@@ -141,11 +141,6 @@ hash = "cb0916589cc2c8c5e54afb9eb32dec111e8bf9ec4cdfbb8b503fe4fac1071f71"
 metafile = true
 
 [[files]]
-file = "mods/cobbreeding.pw.toml"
-hash = "1f99171b8e23441d463e890f02b7f6c023043a66f73db5d630fb491e1621742d"
-metafile = true
-
-[[files]]
 file = "mods/complete-cobblemon-collection-w-legendary-spawns.pw.toml"
 hash = "6993894b157717d3e9ea68e965af6c826f80586c9b2c2e904088565ebac40360"
 metafile = true
